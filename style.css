@@ -1,0 +1,781 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.main {
+  width: 100%;
+}
+
+.navbar {
+  display: flex;
+  width: 100%;
+  height: 80px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 110px;
+  background-color: #f2f3f9;
+}
+
+.firstDiv {
+  font-size: 30px;
+  font-family: sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.secondDiv ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  padding: 0 30px;
+}
+.secondDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.btn button {
+  font: 16px arial;
+  background-color: #00bc98;
+  padding: 9px 24px;
+  border-radius: 7px;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+}
+
+section {
+  background-color: #f2f3f9;
+  padding: 10px 0 30px 0;
+}
+
+.welcome {
+  padding: 25px;
+  align-items: center;
+  text-align: center;
+}
+
+.welcome p {
+  text-align: center;
+  font-size: 20px;
+  color: #00bc98;
+  font-weight: 800;
+  padding-top: 35px;
+}
+
+.welcome h1 {
+  margin: 0px 430px;
+  justify-content: center;
+  font-size: 40px;
+  line-height: 1.4;
+  font-weight: 800;
+  color: #000000;
+  width: 40%;
+  padding-top: 15px;
+}
+
+.box {
+  width: 550px;
+  height: 150px;
+   margin: 0px 480px;
+  border: 2px solid black;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.right {
+  background-color: white;
+}
+
+.left {
+  background-color: white;
+}
+
+.box img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid black;
+}
+
+.input {
+   margin: 40px 480px;
+  display: flex;
+  width: 550px;
+  height: 60px;
+  /* margin: 60px auto; */
+  align-items: center;
+  background-color: white;
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.input input {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+
+.button {
+  background-color: #00c58e;
+  color: white;
+  font-weight: 600;
+  padding: 0 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100px;
+  height: 80px;
+}
+
+.boxes {
+  display: flex;
+}
+
+.left1 {
+  box-sizing: border-box;
+  padding: 35px 0 0 200px;
+}
+
+.b1 {
+  padding-top: 15px;
+  font-size: 25px;
+  font-weight: 900;
+  color: black;
+  line-height: 1.3;
+}
+
+.left1 p {
+  padding-top: 15px;
+  color: #646568;
+}
+
+.left1 img {
+  width: 580px;
+  height: 300px;
+  border-radius: 8px;
+}
+
+.author {
+  padding-top: 15px;
+  display: flex;
+
+}
+
+.author p {
+  color: black;
+  font-size: 15px;
+  padding-left: 18px;
+  
+  padding-bottom: 35px;
+}
+
+.author span {
+  color: black;
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.author img {
+  width: 33px;
+  height: 33px;
+  border-radius: 50%;
+}
+
+.right1 {
+  display: flex;
+  padding: 35px 0 0 50px;
+}
+
+.right1 img {
+  height: 80px;
+  border-radius: 8px;
+}
+
+.right1 p {
+  font-size: 20px;
+  font-weight: 800;
+  padding: 25px 0 0 15px;
+}
+
+
+.editor {
+  padding-left: 200px;
+  padding-top: 130px;
+}
+
+
+.card {
+  font-size: 36px;
+  color: #000000;
+  font-weight: 900;
+  font-family: sans-serif;
+}
+
+.editor p {
+  padding-top: 20px;
+  font-size: 23px;
+}
+
+.cards {
+  display: flex;
+  gap: 120px;
+}
+
+.crd {
+  display: flex;
+  padding-top: 40px;
+  
+}
+
+.crd img {
+  height: 80px;
+  border-radius: 8px;
+}
+
+.crd h3 {
+  font-size: 20px;
+  font-weight: 800;
+  padding: 25px 0 0 15px;
+}
+
+.wave {
+padding: 90px 0 0 750px;
+}
+
+
+.all-boxes {
+  padding-top: 100px;
+  padding-bottom: 50px;
+  position: relative;
+}
+
+.box1 {
+  width: 100%;
+  height: 350px;
+  background-color: white;
+}
+
+.box2 {
+  width: 100%;
+  height: 350px;
+  background-color:#F8F9FE;
+}
+
+.box3 {
+  height: 470px;
+  width: 700px;
+  position: absolute;
+  border: 1px solid black;
+  border-radius: 4px;
+  top: 220px;
+  left: 390px;
+  background-color: #FFFFFF;
+
+  
+}
+
+.box3 p {
+padding:70px 0 0 295px ;
+color: rgb(51, 153, 85);
+font-size: 18px;
+font-weight: 600;
+font-family: sans-serif;
+}
+
+.box3 h2 {
+  padding: 20px 0 0 80px;
+  font-size: 32px;
+  font-weight: 900;
+  font-family: sans-serif;
+}
+
+.supercharge {
+   padding: 20px 0 0 72px;
+   font-size: 21.5px;
+}
+
+ 
+.b-button {
+   margin: 40px 80px;
+  display: flex;
+  width: 550px;
+  height: 60px;
+  /* margin: 60px auto; */
+  align-items: center;
+  background-color: white;
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.b-button input {
+  flex: 1;
+  padding: 15px;
+  border: 1px solid #00c58e;
+  border-radius: 5px;
+  font-size: 16px;
+  outline: none;
+}
+
+.btan {
+  background-color: #00c58e;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100px;
+  height: 55px;
+}
+ 
+.box3 img {
+  padding: 0px 0 0px 200px;
+}
+
+.semrush {
+  padding-left: 200px;
+  padding-top: 60px;
+  height: 600px;
+}
+
+.hubs {
+  justify-content: center;
+  padding: 120px 0 70px 500px;
+  font-size: 27px;
+  font-family: sans-serif;
+  font-weight: 1000;
+  
+}
+
+.resource {
+ background-color: #F8F9FE;
+padding-bottom: 135px;    
+}
+
+.resourses {
+ margin: auto;
+  display: flex;
+  border-radius: 8px;
+  width: 80%;
+  height: 560x;
+  gap: 25px;
+  background-color: white;
+}
+
+.resourses img {
+  border-radius: 8px;
+  height: 570px;
+  width: 370px;
+}
+
+
+.resourses1 {
+  padding-top: 40px;
+  margin: auto;
+  display: flex;
+  border-radius: 8px;
+  width: 80%;
+  height: 560x;
+  gap: 25px;
+  background-color: white;
+}
+
+.resourses1 img {
+  border-radius: 8px;
+  height: 570px;
+  width: 370px;
+}
+
+
+.resourses2 {
+  padding-top: 40px;
+ margin: auto;
+  display: flex;
+  border-radius: 8px;
+  width: 80%;
+  height: 560x;
+  gap: 25px;
+  background-color: white;
+}
+
+.resourses2 img {
+  border-radius: 8px;
+  height: 570px;
+  width: 370px;
+}
+
+
+.resourses3 {
+  padding-top: 40px;
+ margin: auto;
+  display: flex;
+  border-radius: 8px;
+  width: 80%;
+  height: 560x;
+  gap: 25px;
+  background-color: white;
+}
+
+.resourses3 img {
+  border-radius: 8px;
+  height: 570px;
+  width: 370px;
+}
+
+
+.resourses4 {
+padding-top: 40px;
+ margin: auto;
+  display: flex;
+  border-radius: 8px;
+  width: 80%;
+  height: 560x;
+  gap: 25px;
+  background-color: white;
+}
+
+.resourses4 img {
+  border-radius: 8px;
+  height: 570px;
+  width: 370px;
+}
+
+
+
+.learn3 {
+  /* background-color: #00c58e; */
+}
+
+.content {
+  padding: 50px 0 0 30px;
+}
+
+.content p {
+  padding-top: 35px;
+  font-size: 18px;
+}
+
+
+.learn1 {
+  color: #2EC4D8;
+  font-weight: 600;
+  font-family: sans-serif;
+  font-size: 14px;
+}
+
+.learn4 {
+  padding-top: 50px;
+  width: 400px;
+  padding-left: 80px;
+   /* background-color: rgb(20, 85, 85);   */
+}
+
+.learn2 {
+  color: #2EC4D8;
+  font-weight: 600;
+  font-family: sans-serif;
+  font-size: 14px;
+}
+
+.icon {
+  display: flex;            /* gap chalane ke liye */
+  align-items: center;      /* vertically center */
+  gap: 4px;                 /* icon aur text ka gap */
+}
+
+.icon svg {
+  display: block;           /* extra white space hatane ke liye */
+}
+
+.icon p {
+  margin: 13px;                /* default margin remove */
+}
+
+.icon p {
+  font-size: 18px;
+  padding-left: 9px;
+  padding-top: 10px;
+}
+
+  .play {
+    fill: #2EC4D8;       /* Shape ka andar ka color */
+    stroke: #2EC4D8;     /* Border color */
+    stroke-width: 1px; /* Border ki motai */
+    cursor: pointer;
+    padding-top: 5px;   /* Hover pe cursor change */
+  }
+
+.future {
+  line-height: 0.1;
+}
+
+.learn11 {
+ color: #F15E4A;
+  font-weight: 600;
+  font-family: sans-serif;
+  font-size: 14px;
+}
+
+.learn22 {
+  color: #F15E4A;
+  font-weight: 600;
+  font-family: sans-serif;
+  font-size: 14px;
+}
+
+
+
+.icon1 {
+  display: flex;            /* gap chalane ke liye */
+  align-items: center;      /* vertically center */
+  gap: 4px;   
+  line-height: 0.7;              /* icon aur text ka gap */
+}
+
+.icon1 svg {
+  display: block;           /* extra white space hatane ke liye */
+}
+
+.icon1 p {
+  margin: 13px;                /* default margin remove */
+}
+
+.icon1 p {
+  font-size: 18px;
+  padding-left: 9px;
+  padding-top: 10px;
+}
+
+.play1 {
+    fill: #F15E4A;       /* Shape ka andar ka color */
+    stroke: #F15E4A;     /* Border color */
+    stroke-width: 1px; /* Border ki motai */
+    cursor: pointer;
+    padding-top: 5px;   /* Hover pe cursor change */
+  }
+
+  .resourses1 img {
+     border-radius: 8px;
+  height: 430px;
+  width: 370px;
+  }
+
+  .learn33 {
+  color: #F7AA04;
+  font-weight: 600;
+  font-family: sans-serif;
+  font-size: 14px;
+  }
+
+   .learn44 {
+  color: #F7AA04;
+  font-weight: 600;
+  font-family: sans-serif;
+  font-size: 14px;
+  }
+
+  .icon2 {
+  display: flex;            /* gap chalane ke liye */
+  align-items: center;      /* vertically center */
+  gap: 4px;   
+  line-height: 0.7;              /* icon aur text ka gap */
+}
+
+.icon2 svg {
+  display: block;           /* extra white space hatane ke liye */
+}
+
+.icon2 p {
+  margin: 13px;                /* default margin remove */
+}
+
+.icon2 p {
+  font-size: 18px;
+  padding-left: 9px;
+  padding-top: 10px;
+}
+
+.play2 {
+    fill: #F7AA04;       /* Shape ka andar ka color */
+    stroke: #F7AA04;     /* Border color */
+    stroke-width: 1px; /* Border ki motai */
+    cursor: pointer;
+    padding-top: 5px;   /* Hover pe cursor change */
+  }
+
+   .resourses2 img {
+     border-radius: 8px;
+  height: 430px;
+  width: 370px;
+  }
+
+  .learn44 {
+  color: #8256C5;
+  font-weight: 600;
+  font-family: sans-serif;
+  font-size: 14px;
+  }
+
+   .learn55 {
+  color: #8256C5;
+  font-weight: 600;
+  font-family: sans-serif;
+  font-size: 14px;
+  }
+
+  .play4 {
+    fill: #8256C5;       /* Shape ka andar ka color */
+    stroke: #8256C5;     /* Border color */
+    stroke-width: 1px; /* Border ki motai */
+    cursor: pointer;
+    padding-top: 5px;   /* Hover pe cursor change */
+  }
+
+
+  .footer {
+    width: 100%;
+    height: 450px;
+    padding-top: 40px;
+    background-color: #1D2B35;
+  }
+
+   .foot {
+    width: 80%;
+    color: white;
+    margin: auto;
+    display: flex;
+    gap: 210px;
+    height: 250px;
+
+   }
+
+   .foot1 p {
+    width: 350px;
+    padding: 20px 0 0px 14px;
+    font-size: 20px;
+    font-weight: 700;
+   }
+
+   .foot1 img {
+    padding-top: 30px;
+   }
+
+.learn01 {
+    background-color: #1b2b34; 
+    font-family: Arial, sans-serif;
+    width: 120px;
+}
+
+.learn02 {
+    font-weight: bold;
+    color: white;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.learn01 p {
+    color: #9ca3af; 
+    margin: 16px 0;
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.learn01 p:hover {
+    color: white; 
+}
+
+.company {
+  background-color: #1b2b34;
+  font-family: arial, sans-serif;
+  width: 120px;
+}
+
+.company {
+  font-weight: bold;
+  color: white;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.comp p {
+  color: #9ca3af;
+  margin: 16px 0;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.comp p:hover {
+  color: white;
+}
+
+
+
+.connect {
+  background-color: #1b2b34;
+  font-family: arial, sans-serif;
+  width: 120px;
+}
+
+.connect {
+  font-weight: bold;
+  color: white;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.con a {
+  color: #9ca3af;
+  margin: 0 10px;
+  font-size: 30px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.con a:hover {
+  color: white;
+}
+
+  .end {
+    width: 80%;
+    color: white;
+    padding-top: 40px;
+    display: flex;
+    gap: 120px;
+  }
+
+  .hor {
+    margin: auto;
+    width: 80%;
+    color: red;
+  }
+
+  .trade {
+    margin: auto;
+    width: 80%;
+    display: flex;
+    color: #9ca3af;
+    gap: 635px;
+  }
+
+  .right11 {
+    display: flex;
+    padding-right: 4px;
+    gap: 25px;
+  }
